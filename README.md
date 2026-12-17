@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/govtjobmine-logo.png" width="160" alt="Govt Job Mine logo"></p>
+
 # GovtJobMine Free Notes
 
 **Free short notes PDFs for SSC (CGL, CHSL, MTS, GD), RRB (NTPC, Group D) and other govt exams, from Govt Job Mine.**
